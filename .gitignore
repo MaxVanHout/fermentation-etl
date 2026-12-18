@@ -1,5 +1,13 @@
 # Project data
 data/raw
+data/processed/*
+!data/processed/.gitkeep
 
 # Virtual environment
 .venv
+
+# Python cache
+__pycache__/
+
+# macOS
+.DS_Store
